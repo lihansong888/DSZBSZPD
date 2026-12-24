@@ -1,4 +1,232 @@
 #EXTM3U
+#EXTINF:-1 group-title="HS数字频道",华数电影1
+http://106.57.1.45:55555/udp/239.200.200.77:9016
+#EXTINF:-1 group-title="HS数字频道",华数电影2
+http://106.57.1.45:55555/udp/239.200.200.73:9024
+#EXTINF:-1 group-title="HS数字频道",华数电视剧1
+http://106.57.1.45:55555/rtp/239.200.200.72:9020
+#EXTINF:-1 group-title="HS数字频道",华数电视剧2
+http://106.57.1.45:55555/udp/239.200.200.74:9012
+#EXTINF:-1 group-title="HS数字频道",华数电视剧3
+http://106.57.1.45:55555/udp/239.200.200.11:8072
+#EXTINF:-1 group-title="HS数字频道",华数电视剧4
+http://106.57.1.45:55555/rtp/239.200.200.78:1234
+#EXTINF:-1 group-title="HS数字频道",华数动漫
+http://106.57.1.45:55555/rtp/239.200.200.75:9000
+#EXTINF:-1 group-title="HS数字频道",华数电影1
+http://106.59.3.189:55555/udp/239.200.200.77:9016
+#EXTINF:-1 group-title="HS数字频道",华数电影2
+http://106.59.3.189:55555/udp/239.200.200.73:9024
+#EXTINF:-1 group-title="HS数字频道",华数电视剧1
+http://106.59.3.189:55555/rtp/239.200.200.72:9020
+#EXTINF:-1 group-title="HS数字频道",华数电视剧2
+http://106.59.3.189:55555/udp/239.200.200.74:9012
+#EXTINF:-1 group-title="HS数字频道",华数电视剧3
+http://106.59.3.189:55555/udp/239.200.200.11:8072
+#EXTINF:-1 group-title="HS数字频道",华数电视剧4
+http://106.59.3.189:55555/rtp/239.200.200.78:1234
+#EXTINF:-1 group-title="HS数字频道",华数动漫
+http://106.59.3.189:55555/rtp/239.200.200.75:9000
+#EXTINF:-1 group-title="HS数字频道",晴彩竞技
+http://122.246.146.195:8188/udp/233.50.202.26:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩篮球
+http://122.246.146.195:8188/udp/233.50.202.27:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
+http://122.246.146.195:8188/udp/233.50.202.28:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
+http://122.246.146.195:8188/udp/233.50.202.29:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩竞技
+http://122.246.147.102:8188/udp/233.50.202.26:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩篮球
+http://122.246.147.102:8188/udp/233.50.202.27:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
+http://122.246.147.102:8188/udp/233.50.202.28:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
+http://122.246.147.102:8188/udp/233.50.202.29:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩竞技
+http://122.246.147.202:8188/udp/233.50.202.26:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩篮球
+http://122.246.147.202:8188/udp/233.50.202.27:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
+http://122.246.147.202:8188/udp/233.50.202.28:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
+http://122.246.147.202:8188/udp/233.50.202.29:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩竞技
+http://122.246.147.60:8188/udp/233.50.202.26:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩篮球
+http://122.246.147.60:8188/udp/233.50.202.27:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
+http://122.246.147.60:8188/udp/233.50.202.28:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
+http://122.246.147.60:8188/udp/233.50.202.29:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩竞技
+http://122.246.148.67:8188/udp/233.50.202.26:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩篮球
+http://122.246.148.67:8188/udp/233.50.202.27:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
+http://122.246.148.67:8188/udp/233.50.202.28:5140
+#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
+http://122.246.148.67:8188/udp/233.50.202.29:5140
+#EXTINF:-1 group-title="HS数字频道",华数4K电影
+http://106.5.101.198:4022/udp/239.252.220.212:5140
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://106.5.101.198:4022/rtp/239.252.220.136:5140
+#EXTINF:-1 group-title="HS数字频道",华数动画
+http://106.5.101.198:4022/rtp/239.252.219.165:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://106.5.101.198:4022/rtp/239.252.220.137:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://106.5.101.198:4022/rtp/239.252.220.138:5140
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://106.5.101.198:4022/rtp/239.252.220.139:5140
+#EXTINF:-1 group-title="HS数字频道",华数城市剧场
+http://106.5.101.198:4022/rtp/239.252.220.75:5140
+#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
+http://106.5.101.198:4022/rtp/239.252.220.76:5140
+#EXTINF:-1 group-title="HS数字频道",华数古装剧场
+http://106.5.101.198:4022/rtp/239.252.220.77:5140
+#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
+http://106.5.101.198:4022/rtp/239.252.220.88:5140
+#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
+http://106.5.101.198:4022/rtp/239.252.220.79:5140
+#EXTINF:-1 group-title="HS数字频道",华数动作影院
+http://106.5.101.198:4022/rtp/239.252.220.85:5140
+#EXTINF:-1 group-title="HS数字频道",华数碟战剧场
+http://106.5.101.198:4022/rtp/239.252.220.145:5140
+#EXTINF:-1 group-title="HS数字频道",华数星影
+http://106.5.101.198:4022/rtp/239.252.220.210:5140
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://106.5.101.198:4022/rtp/239.252.219.161:5140
+#EXTINF:-1 group-title="HS数字频道",IPTV6华数电影
+http://106.5.101.198:4022/rtp/239.252.220.142:5140
+#EXTINF:-1 group-title="HS数字频道",华数爱上4K
+http://171.105.179.47:4022/udp/239.81.0.123:4056
+#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
+http://112.66.101.45:4022/rtp/239.253.64.212:5140
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://112.66.101.45:4022/rtp/239.253.64.227:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://112.66.101.45:4022/rtp/239.253.64.231:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://112.66.101.45:4022/rtp/239.253.64.211:5140
+#EXTINF:-1 group-title="HS数字频道",华数影视
+http://112.66.101.45:4022/rtp/239.253.64.49:5140
+#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
+http://112.66.101.45:4022/rtp/239.253.64.233:5140
+#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
+http://112.66.101.45:4022/rtp/239.253.64.254:5140
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://112.66.101.45:4022/rtp/239.253.64.232:5140
+#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
+http://112.66.101.45:4022/rtp/239.253.64.228:5140
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://112.66.101.45:4022/rtp/239.253.64.224:5140
+#EXTINF:-1 group-title="HS数字频道",华数家庭影院
+http://112.66.101.45:4022/rtp/239.253.64.225:5140
+#EXTINF:-1 group-title="HS数字频道",华数古装剧场
+http://112.66.101.45:4022/rtp/239.253.64.221:5140
+#EXTINF:-1 group-title="HS数字频道",华数动作影院
+http://112.66.101.45:4022/rtp/239.253.64.220:5140
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://112.66.101.45:4022/rtp/239.253.64.163:5140
+#EXTINF:-1 group-title="HS数字频道",华数城市剧场
+http://112.66.101.45:4022/rtp/239.253.64.218:5140
+#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
+http://223.198.227.5:4000/rtp/239.253.64.212:5140
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://223.198.227.5:4000/rtp/239.253.64.227:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://223.198.227.5:4000/rtp/239.253.64.231:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://223.198.227.5:4000/rtp/239.253.64.211:5140
+#EXTINF:-1 group-title="HS数字频道",华数影视
+http://223.198.227.5:4000/rtp/239.253.64.49:5140
+#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
+http://223.198.227.5:4000/rtp/239.253.64.233:5140
+#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
+http://223.198.227.5:4000/rtp/239.253.64.254:5140
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://223.198.227.5:4000/rtp/239.253.64.232:5140
+#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
+http://223.198.227.5:4000/rtp/239.253.64.228:5140
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://223.198.227.5:4000/rtp/239.253.64.224:5140
+#EXTINF:-1 group-title="HS数字频道",华数家庭影院
+http://223.198.227.5:4000/rtp/239.253.64.225:5140
+#EXTINF:-1 group-title="HS数字频道",华数古装剧场
+http://223.198.227.5:4000/rtp/239.253.64.221:5140
+#EXTINF:-1 group-title="HS数字频道",华数动作影院
+http://223.198.227.5:4000/rtp/239.253.64.220:5140
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://223.198.227.5:4000/rtp/239.253.64.163:5140
+#EXTINF:-1 group-title="HS数字频道",华数城市剧场
+http://223.198.227.5:4000/rtp/239.253.64.218:5140
+#EXTINF:-1 group-title="HS数字频道",IPTV6华数电影
+http://123.179.60.234:4022/rtp/239.29.1.20:5001
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.131.120:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.131.120:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.131.252:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.131.252:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.137.91:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.137.91:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.139.149:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.139.149:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.140.212:4022/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.140.212:4022/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.176.169:4022/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.176.169:4022/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.205.97:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.205.97:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.206.186:4022/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.206.186:4022/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.207.153:4022/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.207.153:4022/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.211.193:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.211.193:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.211.205:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.211.205:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.221.20:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.221.20:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.222.162:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.222.162:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.225.36:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.225.36:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.231.93:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.231.93:8188/udp/239.94.1.25:5140
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://171.213.238.132:8188/udp/239.94.1.39:5140
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://171.213.238.132:8188/udp/239.94.1.25:5140
 #EXTINF:-1 group-title="HS数字频道",华数少儿动画
 http://1.203.174.137:8180/rtp/225.1.8.207:9000
 #EXTINF:-1 group-title="HS数字频道",华数动画
@@ -55,36 +283,6 @@ http://106.120.39.118:4022/rtp/225.1.8.227:4120
 http://106.120.39.118:4022/rtp/225.1.8.228:4120
 #EXTINF:-1 group-title="HS数字频道",华数古装剧场
 http://106.120.39.118:4022/rtp/225.1.8.229:4120
-#EXTINF:-1 group-title="HS数字频道",IPTV6华数电影
-http://123.179.60.234:4022/rtp/239.29.1.20:5001
-#EXTINF:-1 group-title="HS数字频道",华数电影1
-http://106.57.1.45:55555/udp/239.200.200.77:9016
-#EXTINF:-1 group-title="HS数字频道",华数电影2
-http://106.57.1.45:55555/udp/239.200.200.73:9024
-#EXTINF:-1 group-title="HS数字频道",华数电视剧1
-http://106.57.1.45:55555/rtp/239.200.200.72:9020
-#EXTINF:-1 group-title="HS数字频道",华数电视剧2
-http://106.57.1.45:55555/udp/239.200.200.74:9012
-#EXTINF:-1 group-title="HS数字频道",华数电视剧3
-http://106.57.1.45:55555/udp/239.200.200.11:8072
-#EXTINF:-1 group-title="HS数字频道",华数电视剧4
-http://106.57.1.45:55555/rtp/239.200.200.78:1234
-#EXTINF:-1 group-title="HS数字频道",华数动漫
-http://106.57.1.45:55555/rtp/239.200.200.75:9000
-#EXTINF:-1 group-title="HS数字频道",华数电影1
-http://106.59.3.189:55555/udp/239.200.200.77:9016
-#EXTINF:-1 group-title="HS数字频道",华数电影2
-http://106.59.3.189:55555/udp/239.200.200.73:9024
-#EXTINF:-1 group-title="HS数字频道",华数电视剧1
-http://106.59.3.189:55555/rtp/239.200.200.72:9020
-#EXTINF:-1 group-title="HS数字频道",华数电视剧2
-http://106.59.3.189:55555/udp/239.200.200.74:9012
-#EXTINF:-1 group-title="HS数字频道",华数电视剧3
-http://106.59.3.189:55555/udp/239.200.200.11:8072
-#EXTINF:-1 group-title="HS数字频道",华数电视剧4
-http://106.59.3.189:55555/rtp/239.200.200.78:1234
-#EXTINF:-1 group-title="HS数字频道",华数动漫
-http://106.59.3.189:55555/rtp/239.200.200.75:9000
 #EXTINF:-1 group-title="HS数字频道",华数爱上4K
 http://14.109.225.130:4022/rtp/235.254.198.102:7980
 #EXTINF:-1 group-title="HS数字频道",华数少儿动画
@@ -115,226 +313,62 @@ http://14.109.225.130:4022/rtp/235.254.198.117:1744
 http://14.109.225.130:4022/rtp/235.254.198.115:1736
 #EXTINF:-1 group-title="HS数字频道",IPTV6华数电影
 http://14.109.225.130:4022/rtp/235.254.198.15:1336
-#EXTINF:-1 group-title="HS数字频道",华数4K电影
-http://106.5.101.198:4022/udp/239.252.220.212:5140
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://106.5.101.198:4022/rtp/239.252.220.136:5140
-#EXTINF:-1 group-title="HS数字频道",华数动画
-http://106.5.101.198:4022/rtp/239.252.219.165:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://106.5.101.198:4022/rtp/239.252.220.137:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://106.5.101.198:4022/rtp/239.252.220.138:5140
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://106.5.101.198:4022/rtp/239.252.220.139:5140
-#EXTINF:-1 group-title="HS数字频道",华数城市剧场
-http://106.5.101.198:4022/rtp/239.252.220.75:5140
-#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://106.5.101.198:4022/rtp/239.252.220.76:5140
-#EXTINF:-1 group-title="HS数字频道",华数古装剧场
-http://106.5.101.198:4022/rtp/239.252.220.77:5140
-#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://106.5.101.198:4022/rtp/239.252.220.88:5140
-#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://106.5.101.198:4022/rtp/239.252.220.79:5140
-#EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://106.5.101.198:4022/rtp/239.252.220.85:5140
-#EXTINF:-1 group-title="HS数字频道",华数碟战剧场
-http://106.5.101.198:4022/rtp/239.252.220.145:5140
-#EXTINF:-1 group-title="HS数字频道",华数星影
-http://106.5.101.198:4022/rtp/239.252.220.210:5140
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://106.5.101.198:4022/rtp/239.252.219.161:5140
-#EXTINF:-1 group-title="HS数字频道",IPTV6华数电影
-http://106.5.101.198:4022/rtp/239.252.220.142:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩竞技
-http://122.246.146.195:8188/udp/233.50.202.26:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩篮球
-http://122.246.146.195:8188/udp/233.50.202.27:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
-http://122.246.146.195:8188/udp/233.50.202.28:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
-http://122.246.146.195:8188/udp/233.50.202.29:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩竞技
-http://122.246.147.102:8188/udp/233.50.202.26:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩篮球
-http://122.246.147.102:8188/udp/233.50.202.27:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
-http://122.246.147.102:8188/udp/233.50.202.28:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
-http://122.246.147.102:8188/udp/233.50.202.29:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩竞技
-http://122.246.147.202:8188/udp/233.50.202.26:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩篮球
-http://122.246.147.202:8188/udp/233.50.202.27:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
-http://122.246.147.202:8188/udp/233.50.202.28:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
-http://122.246.147.202:8188/udp/233.50.202.29:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩竞技
-http://122.246.147.60:8188/udp/233.50.202.26:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩篮球
-http://122.246.147.60:8188/udp/233.50.202.27:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
-http://122.246.147.60:8188/udp/233.50.202.28:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
-http://122.246.147.60:8188/udp/233.50.202.29:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩竞技
-http://122.246.148.67:8188/udp/233.50.202.26:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩篮球
-http://122.246.148.67:8188/udp/233.50.202.27:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
-http://122.246.148.67:8188/udp/233.50.202.28:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
-http://122.246.148.67:8188/udp/233.50.202.29:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩竞技
-http://122.246.151.225:7777/udp/233.50.202.26:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩篮球
-http://122.246.151.225:7777/udp/233.50.202.27:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩羽毛球
-http://122.246.151.225:7777/udp/233.50.202.28:5140
-#EXTINF:-1 group-title="HS数字频道",晴彩广场舞
-http://122.246.151.225:7777/udp/233.50.202.29:5140
+#EXTINF:-1 group-title="HS数字频道",华数电影
+http://112.109.206.234:9999/rtp/239.255.40.64:8208
+#EXTINF:-1 group-title="HS数字频道",华数电视剧
+http://112.109.206.234:9999/rtp/239.255.40.65:8208
 #EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://112.66.101.45:4022/rtp/239.253.64.212:5140
+http://112.109.206.234:9999/rtp/239.255.40.58:8208
 #EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://112.66.101.45:4022/rtp/239.253.64.227:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://112.66.101.45:4022/rtp/239.253.64.231:5140
+http://112.109.206.234:9999/rtp/239.255.40.70:8208
 #EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://112.66.101.45:4022/rtp/239.253.64.211:5140
+http://112.109.206.234:9999/rtp/239.255.40.69:8208
 #EXTINF:-1 group-title="HS数字频道",华数影视
-http://112.66.101.45:4022/rtp/239.253.64.49:5140
-#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://112.66.101.45:4022/rtp/239.253.64.233:5140
-#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://112.66.101.45:4022/rtp/239.253.64.254:5140
+http://112.109.206.234:9999/rtp/239.255.40.159:8208
 #EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://112.66.101.45:4022/rtp/239.253.64.232:5140
-#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://112.66.101.45:4022/rtp/239.253.64.228:5140
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://112.66.101.45:4022/rtp/239.253.64.224:5140
-#EXTINF:-1 group-title="HS数字频道",华数家庭影院
-http://112.66.101.45:4022/rtp/239.253.64.225:5140
-#EXTINF:-1 group-title="HS数字频道",华数古装剧场
-http://112.66.101.45:4022/rtp/239.253.64.221:5140
-#EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://112.66.101.45:4022/rtp/239.253.64.220:5140
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://112.66.101.45:4022/rtp/239.253.64.163:5140
-#EXTINF:-1 group-title="HS数字频道",华数城市剧场
-http://112.66.101.45:4022/rtp/239.253.64.218:5140
-#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://223.198.224.139:4000/rtp/239.253.64.212:5140
+http://112.109.206.234:9999/rtp/239.255.40.66:8208
 #EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://223.198.224.139:4000/rtp/239.253.64.227:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://223.198.224.139:4000/rtp/239.253.64.231:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://223.198.224.139:4000/rtp/239.253.64.211:5140
-#EXTINF:-1 group-title="HS数字频道",华数影视
-http://223.198.224.139:4000/rtp/239.253.64.49:5140
-#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://223.198.224.139:4000/rtp/239.253.64.233:5140
-#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://223.198.224.139:4000/rtp/239.253.64.254:5140
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://223.198.224.139:4000/rtp/239.253.64.232:5140
-#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://223.198.224.139:4000/rtp/239.253.64.228:5140
+http://123.4.194.97:7000/rtp/225.1.4.175:1233
 #EXTINF:-1 group-title="HS数字频道",华数精选
-http://223.198.224.139:4000/rtp/239.253.64.224:5140
-#EXTINF:-1 group-title="HS数字频道",华数家庭影院
-http://223.198.224.139:4000/rtp/239.253.64.225:5140
-#EXTINF:-1 group-title="HS数字频道",华数古装剧场
-http://223.198.224.139:4000/rtp/239.253.64.221:5140
-#EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://223.198.224.139:4000/rtp/239.253.64.220:5140
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://223.198.224.139:4000/rtp/239.253.64.163:5140
-#EXTINF:-1 group-title="HS数字频道",华数城市剧场
-http://223.198.224.139:4000/rtp/239.253.64.218:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.131.120:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.131.120:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.131.252:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.131.252:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.136.47:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.136.47:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.137.91:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.137.91:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.145.203:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.145.203:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.176.169:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.176.169:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.204.27:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.204.27:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.206.186:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.206.186:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.206.68:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.206.68:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.211.193:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.211.193:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.211.205:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.211.205:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.214.160:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.214.160:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.215.35:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.215.35:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.220.61:4022/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.220.61:4022/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.221.20:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.221.20:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.222.162:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.222.162:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.231.93:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.231.93:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://171.213.238.132:8188/udp/239.94.1.39:5140
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://171.213.238.132:8188/udp/239.94.1.25:5140
-#EXTINF:-1 group-title="HS数字频道",华数爱上4K
-http://171.105.179.47:4022/udp/239.81.0.123:4056
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://175.164.169.147:8188/rtp/232.0.0.102:1234
+http://123.4.194.97:7000/rtp/225.1.4.253:1299
 #EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://175.164.169.147:8188/rtp/232.0.0.203:1234
-#EXTINF:-1 group-title="HS数字频道",华数怀旧电影
-http://175.164.169.147:8188/rtp/232.0.0.48:1234
+http://123.4.194.97:7000/rtp/225.1.4.185:1240
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://123.4.194.97:7000/rtp/225.1.4.189:1238
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://123.4.194.97:7000/rtp/225.1.4.190:1239
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://123.4.194.97:7000/rtp/225.1.4.205:1253
+#EXTINF:-1 group-title="HS数字频道",华数爱电影
+http://123.4.194.97:7000/rtp/225.1.4.6:1035
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://222.141.132.249:8888/rtp/225.1.4.175:1233
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://222.141.132.249:8888/rtp/225.1.4.253:1299
+#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
+http://222.141.132.249:8888/rtp/225.1.4.185:1240
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://222.141.132.249:8888/rtp/225.1.4.189:1238
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://222.141.132.249:8888/rtp/225.1.4.190:1239
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://222.141.132.249:8888/rtp/225.1.4.205:1253
+#EXTINF:-1 group-title="HS数字频道",华数爱电影
+http://222.141.132.249:8888/rtp/225.1.4.6:1035
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://42.237.223.183:8899/rtp/225.1.4.175:1233
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://42.237.223.183:8899/rtp/225.1.4.253:1299
+#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
+http://42.237.223.183:8899/rtp/225.1.4.185:1240
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://42.237.223.183:8899/rtp/225.1.4.189:1238
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://42.237.223.183:8899/rtp/225.1.4.190:1239
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://42.237.223.183:8899/rtp/225.1.4.205:1253
+#EXTINF:-1 group-title="HS数字频道",华数爱电影
+http://42.237.223.183:8899/rtp/225.1.4.6:1035
 #EXTINF:-1 group-title="HS数字频道",华数爱上4K
 http://111.196.133.116:20000/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="HS数字频道",华数星影
@@ -448,6 +482,62 @@ http://123.112.181.227:4022/rtp/239.3.1.199:9000
 #EXTINF:-1 group-title="HS数字频道",华数动画
 http://123.112.181.227:4022/rtp/239.3.1.80:4120
 #EXTINF:-1 group-title="HS数字频道",华数爱上4K
+http://123.112.210.241:4022/rtp/239.3.1.236:2000
+#EXTINF:-1 group-title="HS数字频道",华数星影
+http://123.112.210.241:4022/rtp/239.3.1.94:4120
+#EXTINF:-1 group-title="HS数字频道",华数动作影院
+http://123.112.210.241:4022/rtp/239.3.1.92:4120
+#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
+http://123.112.210.241:4022/rtp/239.3.1.91:4120
+#EXTINF:-1 group-title="HS数字频道",华数家庭影院
+http://123.112.210.241:4022/rtp/239.3.1.93:4120
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://123.112.210.241:4022/rtp/239.3.1.74:4120
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://123.112.210.241:4022/rtp/239.3.1.195:9024
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://123.112.210.241:4022/rtp/239.3.1.194:9020
+#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
+http://123.112.210.241:4022/rtp/239.3.1.68:4120
+#EXTINF:-1 group-title="HS数字频道",华数城市剧场
+http://123.112.210.241:4022/rtp/239.3.1.67:4120
+#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
+http://123.112.210.241:4022/rtp/239.3.1.90:4120
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://123.112.210.241:4022/rtp/239.3.1.196:9012
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://123.112.210.241:4022/rtp/239.3.1.199:9000
+#EXTINF:-1 group-title="HS数字频道",华数动画
+http://123.112.210.241:4022/rtp/239.3.1.80:4120
+#EXTINF:-1 group-title="HS数字频道",华数爱上4K
+http://123.118.13.170:8012/rtp/239.3.1.236:2000
+#EXTINF:-1 group-title="HS数字频道",华数星影
+http://123.118.13.170:8012/rtp/239.3.1.94:4120
+#EXTINF:-1 group-title="HS数字频道",华数动作影院
+http://123.118.13.170:8012/rtp/239.3.1.92:4120
+#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
+http://123.118.13.170:8012/rtp/239.3.1.91:4120
+#EXTINF:-1 group-title="HS数字频道",华数家庭影院
+http://123.118.13.170:8012/rtp/239.3.1.93:4120
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://123.118.13.170:8012/rtp/239.3.1.74:4120
+#EXTINF:-1 group-title="HS数字频道",华数经典电影
+http://123.118.13.170:8012/rtp/239.3.1.195:9024
+#EXTINF:-1 group-title="HS数字频道",华数热播剧场
+http://123.118.13.170:8012/rtp/239.3.1.194:9020
+#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
+http://123.118.13.170:8012/rtp/239.3.1.68:4120
+#EXTINF:-1 group-title="HS数字频道",华数城市剧场
+http://123.118.13.170:8012/rtp/239.3.1.67:4120
+#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
+http://123.118.13.170:8012/rtp/239.3.1.90:4120
+#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
+http://123.118.13.170:8012/rtp/239.3.1.196:9012
+#EXTINF:-1 group-title="HS数字频道",华数少儿动画
+http://123.118.13.170:8012/rtp/239.3.1.199:9000
+#EXTINF:-1 group-title="HS数字频道",华数动画
+http://123.118.13.170:8012/rtp/239.3.1.80:4120
+#EXTINF:-1 group-title="HS数字频道",华数爱上4K
 http://123.118.52.88:8686/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="HS数字频道",华数星影
 http://123.118.52.88:8686/rtp/239.3.1.94:4120
@@ -475,34 +565,6 @@ http://123.118.52.88:8686/rtp/239.3.1.196:9012
 http://123.118.52.88:8686/rtp/239.3.1.199:9000
 #EXTINF:-1 group-title="HS数字频道",华数动画
 http://123.118.52.88:8686/rtp/239.3.1.80:4120
-#EXTINF:-1 group-title="HS数字频道",华数爱上4K
-http://123.118.8.128:8012/rtp/239.3.1.236:2000
-#EXTINF:-1 group-title="HS数字频道",华数星影
-http://123.118.8.128:8012/rtp/239.3.1.94:4120
-#EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://123.118.8.128:8012/rtp/239.3.1.92:4120
-#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://123.118.8.128:8012/rtp/239.3.1.91:4120
-#EXTINF:-1 group-title="HS数字频道",华数家庭影院
-http://123.118.8.128:8012/rtp/239.3.1.93:4120
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://123.118.8.128:8012/rtp/239.3.1.74:4120
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://123.118.8.128:8012/rtp/239.3.1.195:9024
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://123.118.8.128:8012/rtp/239.3.1.194:9020
-#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://123.118.8.128:8012/rtp/239.3.1.68:4120
-#EXTINF:-1 group-title="HS数字频道",华数城市剧场
-http://123.118.8.128:8012/rtp/239.3.1.67:4120
-#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://123.118.8.128:8012/rtp/239.3.1.90:4120
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://123.118.8.128:8012/rtp/239.3.1.196:9012
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://123.118.8.128:8012/rtp/239.3.1.199:9000
-#EXTINF:-1 group-title="HS数字频道",华数动画
-http://123.118.8.128:8012/rtp/239.3.1.80:4120
 #EXTINF:-1 group-title="HS数字频道",华数爱上4K
 http://124.64.217.222:8686/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="HS数字频道",华数星影
@@ -532,151 +594,33 @@ http://124.64.217.222:8686/rtp/239.3.1.199:9000
 #EXTINF:-1 group-title="HS数字频道",华数动画
 http://124.64.217.222:8686/rtp/239.3.1.80:4120
 #EXTINF:-1 group-title="HS数字频道",华数爱上4K
-http://125.34.50.88:7077/rtp/239.3.1.236:2000
+http://125.34.48.71:7077/rtp/239.3.1.236:2000
 #EXTINF:-1 group-title="HS数字频道",华数星影
-http://125.34.50.88:7077/rtp/239.3.1.94:4120
+http://125.34.48.71:7077/rtp/239.3.1.94:4120
 #EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://125.34.50.88:7077/rtp/239.3.1.92:4120
+http://125.34.48.71:7077/rtp/239.3.1.92:4120
 #EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://125.34.50.88:7077/rtp/239.3.1.91:4120
+http://125.34.48.71:7077/rtp/239.3.1.91:4120
 #EXTINF:-1 group-title="HS数字频道",华数家庭影院
-http://125.34.50.88:7077/rtp/239.3.1.93:4120
+http://125.34.48.71:7077/rtp/239.3.1.93:4120
 #EXTINF:-1 group-title="HS数字频道",华数精选
-http://125.34.50.88:7077/rtp/239.3.1.74:4120
+http://125.34.48.71:7077/rtp/239.3.1.74:4120
 #EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://125.34.50.88:7077/rtp/239.3.1.195:9024
+http://125.34.48.71:7077/rtp/239.3.1.195:9024
 #EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://125.34.50.88:7077/rtp/239.3.1.194:9020
+http://125.34.48.71:7077/rtp/239.3.1.194:9020
 #EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://125.34.50.88:7077/rtp/239.3.1.68:4120
+http://125.34.48.71:7077/rtp/239.3.1.68:4120
 #EXTINF:-1 group-title="HS数字频道",华数城市剧场
-http://125.34.50.88:7077/rtp/239.3.1.67:4120
+http://125.34.48.71:7077/rtp/239.3.1.67:4120
 #EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://125.34.50.88:7077/rtp/239.3.1.90:4120
+http://125.34.48.71:7077/rtp/239.3.1.90:4120
 #EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://125.34.50.88:7077/rtp/239.3.1.196:9012
+http://125.34.48.71:7077/rtp/239.3.1.196:9012
 #EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://125.34.50.88:7077/rtp/239.3.1.199:9000
+http://125.34.48.71:7077/rtp/239.3.1.199:9000
 #EXTINF:-1 group-title="HS数字频道",华数动画
-http://125.34.50.88:7077/rtp/239.3.1.80:4120
-#EXTINF:-1 group-title="HS数字频道",华数爱上4K
-http://222.129.35.43:4022/rtp/239.3.1.236:2000
-#EXTINF:-1 group-title="HS数字频道",华数星影
-http://222.129.35.43:4022/rtp/239.3.1.94:4120
-#EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://222.129.35.43:4022/rtp/239.3.1.92:4120
-#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://222.129.35.43:4022/rtp/239.3.1.91:4120
-#EXTINF:-1 group-title="HS数字频道",华数家庭影院
-http://222.129.35.43:4022/rtp/239.3.1.93:4120
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://222.129.35.43:4022/rtp/239.3.1.74:4120
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://222.129.35.43:4022/rtp/239.3.1.195:9024
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://222.129.35.43:4022/rtp/239.3.1.194:9020
-#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://222.129.35.43:4022/rtp/239.3.1.68:4120
-#EXTINF:-1 group-title="HS数字频道",华数城市剧场
-http://222.129.35.43:4022/rtp/239.3.1.67:4120
-#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://222.129.35.43:4022/rtp/239.3.1.90:4120
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://222.129.35.43:4022/rtp/239.3.1.196:9012
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://222.129.35.43:4022/rtp/239.3.1.199:9000
-#EXTINF:-1 group-title="HS数字频道",华数动画
-http://222.129.35.43:4022/rtp/239.3.1.80:4120
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://123.4.195.101:7000/rtp/225.1.4.175:1233
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://123.4.195.101:7000/rtp/225.1.4.253:1299
-#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://123.4.195.101:7000/rtp/225.1.4.185:1240
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://123.4.195.101:7000/rtp/225.1.4.189:1238
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://123.4.195.101:7000/rtp/225.1.4.190:1239
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://123.4.195.101:7000/rtp/225.1.4.205:1253
-#EXTINF:-1 group-title="HS数字频道",华数爱电影
-http://123.4.195.101:7000/rtp/225.1.4.6:1035
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://222.141.128.251:8888/rtp/225.1.4.175:1233
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://222.141.128.251:8888/rtp/225.1.4.253:1299
-#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://222.141.128.251:8888/rtp/225.1.4.185:1240
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://222.141.128.251:8888/rtp/225.1.4.189:1238
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://222.141.128.251:8888/rtp/225.1.4.190:1239
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://222.141.128.251:8888/rtp/225.1.4.205:1253
-#EXTINF:-1 group-title="HS数字频道",华数爱电影
-http://222.141.128.251:8888/rtp/225.1.4.6:1035
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://222.141.129.122:8888/rtp/225.1.4.175:1233
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://222.141.129.122:8888/rtp/225.1.4.253:1299
-#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://222.141.129.122:8888/rtp/225.1.4.185:1240
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://222.141.129.122:8888/rtp/225.1.4.189:1238
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://222.141.129.122:8888/rtp/225.1.4.190:1239
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://222.141.129.122:8888/rtp/225.1.4.205:1253
-#EXTINF:-1 group-title="HS数字频道",华数爱电影
-http://222.141.129.122:8888/rtp/225.1.4.6:1035
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://42.237.223.183:8899/rtp/225.1.4.175:1233
-#EXTINF:-1 group-title="HS数字频道",华数精选
-http://42.237.223.183:8899/rtp/225.1.4.253:1299
-#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://42.237.223.183:8899/rtp/225.1.4.185:1240
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://42.237.223.183:8899/rtp/225.1.4.189:1238
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://42.237.223.183:8899/rtp/225.1.4.190:1239
-#EXTINF:-1 group-title="HS数字频道",华数魅力时尚
-http://42.237.223.183:8899/rtp/225.1.4.205:1253
-#EXTINF:-1 group-title="HS数字频道",华数爱电影
-http://42.237.223.183:8899/rtp/225.1.4.6:1035
-#EXTINF:-1 group-title="HS数字频道",华数电影
-http://112.109.206.234:9999/rtp/239.255.40.64:8208
-#EXTINF:-1 group-title="HS数字频道",华数电视剧
-http://112.109.206.234:9999/rtp/239.255.40.65:8208
-#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
-http://112.109.206.234:9999/rtp/239.255.40.58:8208
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://112.109.206.234:9999/rtp/239.255.40.70:8208
-#EXTINF:-1 group-title="HS数字频道",华数热播剧场
-http://112.109.206.234:9999/rtp/239.255.40.69:8208
-#EXTINF:-1 group-title="HS数字频道",华数影视
-http://112.109.206.234:9999/rtp/239.255.40.159:8208
-#EXTINF:-1 group-title="HS数字频道",华数少儿动画
-http://112.109.206.234:9999/rtp/239.255.40.66:8208
-#EXTINF:-1 group-title="HS数字频道",华数电影
-http://27.10.248.78:4022/udp/225.0.4.50:7980
-#EXTINF:-1 group-title="HS数字频道",华数电视剧
-http://27.10.248.78:4022/udp/225.0.4.54:7980
-#EXTINF:-1 group-title="HS数字频道",华数经典电影
-http://27.10.248.78:4022/udp/225.0.4.48:7980
-#EXTINF:-1 group-title="HS数字频道",华数古装剧场
-http://27.10.248.78:4022/udp/225.0.4.147:7980
-#EXTINF:-1 group-title="HS数字频道",华数武侠剧场
-http://27.10.248.78:4022/udp/225.0.4.168:7980
-#EXTINF:-1 group-title="HS数字频道",华数军旅剧场
-http://27.10.248.78:4022/udp/225.0.4.146:7980
-#EXTINF:-1 group-title="HS数字频道",华数喜剧影院
-http://27.10.248.78:4022/udp/225.0.4.169:7980
-#EXTINF:-1 group-title="HS数字频道",华数动作影院
-http://27.10.248.78:4022/udp/225.0.4.170:7980
-#EXTINF:-1 group-title="HS数字频道",华数家庭影院
-http://27.10.248.78:4022/udp/225.0.4.171:7980
-#EXTINF:-1 group-title="HS数字频道",华数星影
-http://27.10.248.78:4022/udp/225.0.4.172:7980
+http://125.34.48.71:7077/rtp/239.3.1.80:4120
 #EXTINF:-1 group-title="HS数字频道",华数电影
 http://27.10.88.111:4022/udp/225.0.4.50:7980
 #EXTINF:-1 group-title="HS数字频道",华数电视剧
@@ -717,75 +661,9 @@ http://27.11.187.223:4022/udp/225.0.4.170:7980
 http://27.11.187.223:4022/udp/225.0.4.171:7980
 #EXTINF:-1 group-title="HS数字频道",华数星影
 http://27.11.187.223:4022/udp/225.0.4.172:7980
-#EXTINF:-1 group-title="HS咪咕",CETV-1 中国教育1
-http://gslbmgsplive.miguvideo.com/migu/kailu/cetv1/50/20240709/index.m3u8?msisdn=20261224203044d3511f5c46be4cf5b8e2fcfde62a0379&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261224203044&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=180.153.160.8&SecurityKey=20261224203044&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=253338e7401ac7c4396dfe66680a181f&ddCalcu=f215v83a13da3a088e676460e1fadc679c34&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",CETV-2 中国教育2
-http://gslbmgsplive.miguvideo.com/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612242030454c752917cef44d4bb6bbd75d5045ddd9&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261224203045&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=180.153.160.8&SecurityKey=20261224203045&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8c6288da9d942d6967b49dd4bc5065f3&ddCalcu=38fcv56a62a08a58cdba49ddd99442bd7669&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",CETV-4 中国教育4
-http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=20261224203045a36501e2fb3c4692bcdcd9c2149536a6&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261224203045&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=180.153.160.8&SecurityKey=20261224203045&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1400a404f7b149fd45f64ea674a621e5&ddCalcu=51e4v10a20b6aaa440746fa7eb4164f95f4d&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",上海新闻综合
-http://gslbmgsplive.miguvideo.com/migu/kailu/xwzhhd265/53/20210617/index.m3u8?msisdn=202612242030465ff2e3cd1cfe4bd6bf8af9df2cc7318e&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261224203046&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=180.153.160.8&SecurityKey=20261224203046&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b3fcbdd058e6418d7f4dea89069be2f0&ddCalcu=0bf3v2faecwbba9d6d009588aee6d441f87d&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",江苏城市
-http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=2026122420304728074974fb8d418d9eae0ebde0e65e24&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261224203047&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=180.153.160.8&SecurityKey=20261224203047&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a9f78f8fd3e0f614ac4e73d316d7908f&ddCalcu=fa89v0fa97x78adf681f3dd33e70ef46c1a4&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",江苏影视
-http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=20261224203047757c56a28fbb428da6b403f823782d71&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261224203047&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=180.153.160.8&SecurityKey=20261224203047&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=770e947ed27e4699172f4b682dfd0088&ddCalcu=8787v00a0ewd9af4d72e8d62b74ef4267919&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",江苏教育
-http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=20261224203048527d3430a2f341c6a03de20ecf911256&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261224203048&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=180.153.160.8&SecurityKey=20261224203048&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=979b5bd6e46647a7d09244c02d665e89&ddCalcu=9987ve9a5bb65a6bdd260ec4464624970ad7&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",南京十八
-http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingsb/50/20230719/index.m3u8?msisdn=202612242030487b865427356f40edb295afebef10c11d&mdspid=&spid=699067&netType=0&sid=5910021864&pid=2028597139&timestamp=20261224203048&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=838151753&ParentNodeID=-99&assertID=5910021864&client_ip=180.153.160.8&SecurityKey=20261224203048&promotionId=&mvid=5900006207&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d7220c13aaf8b18c2d796b1da0e073d8&ddCalcu=8dd7v32a72x00aec01a3da1abf689b71d82c&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",宜兴新闻
-http://gslbmgsplive.miguvideo.com/migu/kailu/yxxwzh/50/20250604/index.m3u8?msisdn=202612242030496204223e4c864b459aaf9231ae5ba166&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261224203049&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=180.153.160.8&SecurityKey=20261224203049&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e2dfdc34ee75d8e1d32ecfed2f8fd75b&ddCalcu=be52v7dadflfda8cf324deeef7c5ed283ed1&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",南通新闻综合
-http://gslbmgsplive.miguvideo.com/migu/kailu/ntxwzh/50/20250604/index.m3u8?msisdn=2026122420305009ff7cd8a8974649abe868d5a4c71656&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261224203050&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=180.153.160.8&SecurityKey=20261224203050&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8b60002512c86e4211df760d40504196&ddCalcu=689bv16a40l00a500245d1026c78f6de1412&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",淮安新闻综合
-http://gslbmgsplive.miguvideo.com/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=2026122420305092b7d1656ab74b86bd95a33bc4c253f8&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261224203050&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=180.153.160.8&SecurityKey=20261224203050&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=aaff949bbc438ab82f20d46b50e3ac08&ddCalcu=8a0avcfaafk39ae4095bbb6c44d3082afb28&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",连云港新闻综合
-http://gslbmgsplive.miguvideo.com/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=2026122420305117b8ac6273284b1682ce5ffceda8a6ce&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261224203051&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=180.153.160.8&SecurityKey=20261224203051&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d77cb6b6a871ff8a09797d153b3672ef&ddCalcu=fde7v27a7cx6ba36bb365a18d7719f7f980a&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",镇江新闻综合
-http://gslbmgsplive.miguvideo.com/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=20261224203052a9dae6d04b074431a089e94c722cb8bc&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261224203052&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=180.153.160.8&SecurityKey=20261224203052&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bb360b80ac7861c6543389c0602f08bd&ddCalcu=dbbbv83a06xf0a2b08600acc978836314c56&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",陕西新闻资讯
-http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=20261224203052cca78e1f0b7f4468835ccd938338bcab&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261224203052&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=180.153.160.8&SecurityKey=20261224203052&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=027e57b8c9df21722104e99e29eea1a8&ddCalcu=80a2v17aaeae5ae79b28ec999def42011722&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",陕西都市青春
-http://gslbmgsplive.miguvideo.com/migu/kailu/sxdsqc/50/20250804/index.m3u8?msisdn=2026122420305300d09b3ea4f84ae1836f0a6a3b03193a&mdspid=&spid=600572&netType=0&sid=5910022190&pid=2028597139&timestamp=20261224203053&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=956909358&ParentNodeID=-99&assertID=5910022190&client_ip=180.153.160.8&SecurityKey=20261224203053&promotionId=&mvid=5900006713&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=21302c8bafb45ada040c1ca63ed5c174&ddCalcu=4271v13ac0b52adce83b6aafcb14c50a4d0a&sv=10004&ct=android
-#EXTINF:-1 group-title="HS咪咕",陕西体育休闲
-http://gslbmgsplive.miguvideo.com/migu/kailu/sxtyxx/50/20250804/index.m3u8?msisdn=202612242030533be2706e95104246b2cf12b36445a3bd&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261224203053&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=180.153.160.8&SecurityKey=20261224203053&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=31b8b25008ec63338ece2a5e7ddd3232&ddCalcu=2331v2ba38bdbad2d570e058ae2ce6c3e383&sv=10004&ct=android
-#EXTINF:-1 group-title="Z视介",浙江卫视
-https://zwebl04.cztv.com/live/channel011080Pnew.m3u8?auth_key=1798115499101-0-0-09c7287a6883f763ec828049b1c72795
-#EXTINF:-1 group-title="Z视介",浙江卫视
-https://zwebl04.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798115499101-0-0-9333697178cdc21b32c8d4950b632edc
-#EXTINF:-1 group-title="Z视介",钱江都市
-https://zwebl02.cztv.com/live/channel021080Pnew.m3u8?auth_key=1798115499545-0-0-da430ecfdbbf9aba734e81df33542045
-#EXTINF:-1 group-title="Z视介",钱江都市
-https://zwebl02.cztv.com/live/channel02720Pnew.m3u8?auth_key=1798115499545-0-0-f781e3ed1579b1777e0218d7c300e720
-#EXTINF:-1 group-title="Z视介",经济生活
-https://zwebl02.cztv.com/live/channel031080Pnew.m3u8?auth_key=1798115499962-0-0-8c7095498f304c3f1f01de32b1381c70
-#EXTINF:-1 group-title="Z视介",经济生活
-https://zwebl02.cztv.com/live/channel03720Pnew.m3u8?auth_key=1798115499963-0-0-72d5dff032a628dd5c42db71218d298c
-#EXTINF:-1 group-title="Z视介",教科影视
-https://zwebl06.cztv.com/live/channel041080Pnew.m3u8?auth_key=1798115500422-0-0-41442e0ca761339b09b51b9e72ade087
-#EXTINF:-1 group-title="Z视介",教科影视
-https://zwebl06.cztv.com/live/channel04720Pnew.m3u8?auth_key=1798115500423-0-0-047d0581fc718f7c25ea300659144482
-#EXTINF:-1 group-title="Z视介",民生休闲
-https://zwebl06.cztv.com/live/channel061080Pnew.m3u8?auth_key=1798115500903-0-0-2e605b96ffc77e829bea9dc65adb36a9
-#EXTINF:-1 group-title="Z视介",民生休闲
-https://zwebl06.cztv.com/live/channel06720Pnew.m3u8?auth_key=1798115500903-0-0-75e4a12b10dd53f3ae7e0e0eefb8908f
-#EXTINF:-1 group-title="Z视介",新闻
-https://zwebl06.cztv.com/live/channel071080Pnew.m3u8?auth_key=1798115501371-0-0-f4084a1ce5d03263d611a88a488ad867
-#EXTINF:-1 group-title="Z视介",新闻
-https://zwebl06.cztv.com/live/channel07720Pnew.m3u8?auth_key=1798115501371-0-0-eae53276c06fb6cb63ee4900bbc237a3
-#EXTINF:-1 group-title="Z视介",少儿频道
-https://zwebl06.cztv.com/live/channel081080Pnew.m3u8?auth_key=1798115501779-0-0-f3c89b1753b0de557d749948b4cc48b3
-#EXTINF:-1 group-title="Z视介",少儿频道
-https://zwebl06.cztv.com/live/channel08720Pnew.m3u8?auth_key=1798115501780-0-0-97b7b3c8f9f0c5a8f055b43bfd7820e6
-#EXTINF:-1 group-title="Z视介",浙江国际
-https://zwebl06.cztv.com/live/channel101080Pnew.m3u8?auth_key=1798115502173-0-0-5a6d55b74b011b8de37386cfae663f62
-#EXTINF:-1 group-title="Z视介",浙江国际
-https://zwebl06.cztv.com/live/channel10720Pnew.m3u8?auth_key=1798115502173-0-0-85c20530e67ec6aa7482650215b507ef
-#EXTINF:-1 group-title="Z视介",好易购
-https://zwebl04.cztv.com/live/channel111080Pnew.m3u8?auth_key=1798115502597-0-0-5c0b0eb97e3762cb2101bf0612f63445
-#EXTINF:-1 group-title="Z视介",好易购
-https://zwebl04.cztv.com/live/channel11720Pnew.m3u8?auth_key=1798115502597-0-0-c0764742db706610083b82023f79dc6c
-#EXTINF:-1 group-title="Z视介",之江纪录
-https://zwebl02.cztv.com/live/channel121080Pnew.m3u8?auth_key=1798115502993-0-0-6fd13c1c2d5dafaa89429077f9af4dad
-#EXTINF:-1 group-title="Z视介",之江纪录
-https://zwebl02.cztv.com/live/channel12720Pnew.m3u8?auth_key=1798115502993-0-0-2ca0c25000361ee2b2a4b70473b361c6
+#EXTINF:-1 group-title="HS数字频道",华数精选
+http://175.164.169.147:8188/rtp/232.0.0.102:1234
+#EXTINF:-1 group-title="HS数字频道",华数谍战剧场
+http://175.164.169.147:8188/rtp/232.0.0.203:1234
+#EXTINF:-1 group-title="HS数字频道",华数怀旧电影
+http://175.164.169.147:8188/rtp/232.0.0.48:1234
